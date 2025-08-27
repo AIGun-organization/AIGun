@@ -1,0 +1,8 @@
+SUCCESS = "success"
+UNKNOWN_ERROR = "Unknown exception occurred, please try again later"
+AUTH_FAIL = "Authorization failed"
+LOGIN_FAIL = "Login failed,CHECK YOUR USERNAME OR PASSWORD"
+REQUEST_PARAM_VARIFY_FAILED = "Request params verification failed"
+REQUIRED_PARAM_MISSING = "Request failed, missing required params"
+PYDANTIC_VERIFY_FAIL = "Response format error: Pydantic verification failed"
+DB_ERROR = "Operation failed, please try again later"
